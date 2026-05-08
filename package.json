@@ -1,0 +1,26 @@
+{
+  "name": "nexcart",
+  "version": "1.0.0",
+  "description": "Multi-vendor e-commerce marketplace built with MERN stack",
+  "main": "server/server.js",
+  "scripts": {
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "install-server": "cd server && npm install",
+    "install-client": "cd client && npm install",
+    "install-all": "npm install && npm run install-server && npm run install-client",
+    "build": "cd client && npm run build"
+  },
+  "keywords": [
+    "ecommerce",
+    "marketplace",
+    "mern",
+    "multi-vendor"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
